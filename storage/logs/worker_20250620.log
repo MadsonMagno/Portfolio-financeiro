@@ -1,0 +1,12 @@
+[20/06/2025  0:00:02,47] ===== INÍCIO DO WORKER ===== 
+[20/06/2025  0:00:12,80] Worker finalizado. Código: 0 
+[20/06/2025  0:00:12,80] Processamento concluído com sucesso 
+[20/06/2025  0:42:33,76] ===== INÍCIO DO WORKER ===== 
+[20/06/2025  1:14:57,41] Worker finalizado. Código: 12 
+[20/06/2025  1:14:57,42] Erro detectado. Reiniciando em 30 segundos 
+[20/06/2025  1:15:27,18] Reiniciando worker... 
+[20/06/2025  1:15:27,29] ===== INÍCIO DO WORKER ===== 
+[20/06/2025  1:54:27,03] Worker finalizado. Código: 12 
+[20/06/2025  1:54:27,03] Erro detectado. Reiniciando em 30 segundos 
+[20/06/2025  1:54:57,21] Reiniciando worker... 
+[20/06/2025  1:54:57,27] ===== INÍCIO DO WORKER ===== 

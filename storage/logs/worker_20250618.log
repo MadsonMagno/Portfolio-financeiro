@@ -1,0 +1,8 @@
+[18/06/2025 15:43:07,90] Iniciando worker Laravel 
+[18/06/2025 16:08:57,62] Worker finalizado. Código: 12 
+[18/06/2025 16:08:57,62] Worker encerrado com erro. Verificar logs 
+[18/06/2025 16:09:07,15] Iniciando worker Laravel 
+[18/06/2025 16:23:48,09] ===== INÍCIO DO WORKER ===== 
+[18/06/2025 16:52:25,06] Worker finalizado. Código: 12 
+[18/06/2025 16:52:25,06] Erro detectado. Reiniciando em 30 segundos 
+[18/06/2025 16:52:25,06] Reiniciando worker... 

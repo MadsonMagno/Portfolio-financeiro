@@ -1,0 +1,106 @@
+[19/06/2025  0:00:02,47] ===== INÍCIO DO WORKER ===== 
+[19/06/2025  0:35:12,06] Worker finalizado. Código: 12 
+[19/06/2025  0:35:12,06] Erro detectado. Reiniciando em 30 segundos 
+[19/06/2025  0:35:12,06] Reiniciando worker... 
+[19/06/2025 15:00:01,45] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 15:32:40,02] Worker finalizado. Código: 0 
+[19/06/2025 15:32:40,02] Processamento concluído com sucesso 
+[19/06/2025 15:32:40,02] Reiniciando worker... 
+[19/06/2025 18:45:41,04] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 18:45:51,40] Worker finalizado. Código: 0 
+[19/06/2025 18:45:51,40] Processamento concluído com sucesso 
+[19/06/2025 18:45:51,41] Reiniciando worker... 
+[19/06/2025 18:46:02,64] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 18:46:12,97] Worker finalizado. Código: 0 
+[19/06/2025 18:46:12,97] Processamento concluído com sucesso 
+[19/06/2025 18:46:12,98] Reiniciando worker... 
+[19/06/2025 20:59:32,76] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 20:59:43,08] Worker finalizado. Código: 0 
+[19/06/2025 20:59:43,08] Processamento concluído com sucesso 
+[19/06/2025 20:59:43,10] Reiniciando worker... 
+[19/06/2025 21:00:01,04] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 21:00:11,35] Worker finalizado. Código: 0 
+[19/06/2025 21:00:11,35] Processamento concluído com sucesso 
+[19/06/2025 21:00:11,37] Reiniciando worker... 
+[19/06/2025 21:07:05,26] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 21:07:15,62] Worker finalizado. Código: 0 
+[19/06/2025 21:07:15,62] Processamento concluído com sucesso 
+[19/06/2025 21:12:15,17] Reiniciando worker... 
+[19/06/2025 22:16:07,04] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 22:16:17,36] Worker finalizado. Código: 0 
+[19/06/2025 22:16:17,36] Processamento concluído com sucesso 
+[19/06/2025 22:17:13,49] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 22:17:23,81] Worker finalizado. Código: 0 
+[19/06/2025 22:17:23,81] Processamento concluído com sucesso 
+[19/06/2025 22:22:23,14] Reiniciando worker... 
+[19/06/2025 22:22:23,16] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 22:22:33,47] Worker finalizado. Código: 0 
+[19/06/2025 22:22:33,47] Processamento concluído com sucesso 
+[19/06/2025 22:27:33,13] Reiniciando worker... 
+[19/06/2025 22:27:33,17] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 22:27:43,47] Worker finalizado. Código: 0 
+[19/06/2025 22:27:43,47] Processamento concluído com sucesso 
+[19/06/2025 22:32:43,16] Reiniciando worker... 
+[19/06/2025 22:32:43,18] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 22:32:53,50] Worker finalizado. Código: 0 
+[19/06/2025 22:32:53,50] Processamento concluído com sucesso 
+[19/06/2025 22:37:53,13] Reiniciando worker... 
+[19/06/2025 22:37:53,15] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 22:38:03,46] Worker finalizado. Código: 0 
+[19/06/2025 22:38:03,46] Processamento concluído com sucesso 
+[19/06/2025 22:43:03,16] Reiniciando worker... 
+[19/06/2025 22:43:03,19] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 22:43:13,49] Worker finalizado. Código: 0 
+[19/06/2025 22:43:13,51] Processamento concluído com sucesso 
+[19/06/2025 22:48:13,20] Reiniciando worker... 
+[19/06/2025 22:48:13,22] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 22:48:23,52] Worker finalizado. Código: 0 
+[19/06/2025 22:48:23,52] Processamento concluído com sucesso 
+[19/06/2025 22:53:23,19] Reiniciando worker... 
+[19/06/2025 22:53:23,23] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 22:53:33,57] Worker finalizado. Código: 0 
+[19/06/2025 22:53:33,57] Processamento concluído com sucesso 
+[19/06/2025 22:58:33,17] Reiniciando worker... 
+[19/06/2025 22:58:33,20] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 22:58:43,51] Worker finalizado. Código: 0 
+[19/06/2025 22:58:43,51] Processamento concluído com sucesso 
+[19/06/2025 23:03:43,11] Reiniciando worker... 
+[19/06/2025 23:03:43,14] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 23:03:53,46] Worker finalizado. Código: 0 
+[19/06/2025 23:03:53,46] Processamento concluído com sucesso 
+[19/06/2025 23:08:53,19] Reiniciando worker... 
+[19/06/2025 23:08:53,22] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 23:09:03,53] Worker finalizado. Código: 0 
+[19/06/2025 23:09:03,53] Processamento concluído com sucesso 
+[19/06/2025 23:14:03,12] Reiniciando worker... 
+[19/06/2025 23:14:03,15] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 23:14:13,48] Worker finalizado. Código: 0 
+[19/06/2025 23:14:13,48] Processamento concluído com sucesso 
+[19/06/2025 23:19:13,12] Reiniciando worker... 
+[19/06/2025 23:19:13,14] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 23:19:23,46] Worker finalizado. Código: 0 
+[19/06/2025 23:19:23,46] Processamento concluído com sucesso 
+[19/06/2025 23:24:23,17] Reiniciando worker... 
+[19/06/2025 23:24:23,20] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 23:24:33,50] Worker finalizado. Código: 0 
+[19/06/2025 23:24:33,50] Processamento concluído com sucesso 
+[19/06/2025 23:29:33,11] Reiniciando worker... 
+[19/06/2025 23:29:33,15] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 23:29:44,03] Worker finalizado. Código: 0 
+[19/06/2025 23:29:44,03] Processamento concluído com sucesso 
+[19/06/2025 23:34:44,17] Reiniciando worker... 
+[19/06/2025 23:34:44,19] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 23:34:54,54] Worker finalizado. Código: 0 
+[19/06/2025 23:34:54,54] Processamento concluído com sucesso 
+[19/06/2025 23:39:54,16] Reiniciando worker... 
+[19/06/2025 23:39:54,19] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 23:40:04,52] Worker finalizado. Código: 0 
+[19/06/2025 23:40:04,52] Processamento concluído com sucesso 
+[19/06/2025 23:45:04,21] Reiniciando worker... 
+[19/06/2025 23:45:04,23] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 23:45:14,55] Worker finalizado. Código: 0 
+[19/06/2025 23:45:14,55] Processamento concluído com sucesso 
+[19/06/2025 23:50:14,17] Reiniciando worker... 
+[19/06/2025 23:50:14,21] ===== INÍCIO DO WORKER ===== 
+[19/06/2025 23:50:24,53] Worker finalizado. Código: 0 
+[19/06/2025 23:50:24,53] Processamento concluído com sucesso 
